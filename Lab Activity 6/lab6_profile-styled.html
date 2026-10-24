@@ -1,0 +1,142 @@
+<!--
+    Nathalie Dequito
+    CMSC 3 Lab Activity #6
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nathalie (Solemniee) - Personal Profile</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab6_style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Container Card Styling */
+        body {
+            color: #1B2632;
+            padding: 20px;
+        }
+
+        /* group selector for heading*/
+        h1, h2 {
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        /* main title ID selector*/
+        #main-title {
+            color: #FFB162;
+            text-align: center;
+            font-size: 28px;
+            margin-top: 10px;
+        }
+
+        /* mark/highlight element style */
+        mark {
+            background-color: #FFB162;
+            color: #1B2632;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        .card {
+            background-color: #EEE9DF;
+            border: 2px solid #C9C1B1;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 650px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Descendant Selector for <p> in card */
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        /* hr style */
+        hr {
+            border: 0;
+            height: 1px;
+            background: #C9C1B1;
+            margin: 15px 0;
+        }
+
+        /* Pseudo-class for link */
+        a {
+            color: #A35139;
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #FFB162;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="main-title">Nathalie (Solemniee) - Personal Profile</h1>
+
+    <div class="card">
+        <h2><mark>About Me</mark></h2>
+        <p>Hello! My name is <b style="color: #A35139">Nathalie Mae R. Dequito</b>.</p>
+        <p>I am a <i>first year BSCS student</i> studying at <strong style="color: #A35139">UP Mindanao</strong>.</p>
+        <p>I want to learn more about <em>web development and programming</em>, and master these skills!</p>
+
+        <hr>
+
+        <h2><mark>More about me!</mark></h2>
+        <p>I like to read, write, and play games!</p>
+        <p>My current favorite games are <em style="color: #A35139">Reverse 1999, and Honkai Star Rail.</em></p>
+        <p>On my free time, I also enjoy watching anime and exploring new technologies.</p>
+        <p>I want to learn new programming languages that I've not yet explored, like <b style="color: #A35139"><i>Rust, C++, and more.</i></b></p>
+        
+        <hr>
+        
+        <p><b>Fun facts about me:</b></p>
+        <p>I am the 2<sup>nd</sup> child in my family.</p>
+        <p>My favorite compound formula is HNO<sub>3</sub>.</p>
+        <p>I <b style="color:#A35139">really</b> love cats!</p>
+
+        <br>
+
+        <p style="text-align: center; color: #2C3B4D; margin-top: 10px;">
+            <small>Hey, I'm whispering to you, hehe. If you want to learn more about me, check out my github repo!</small>
+        </p>
+        
+        <div style="text-align: center; margin-top: 5px;">
+            <small><a href="https://github.com/Solemniie" target="_blank">My Github Account</a></small>
+        </div>
+
+        <p style="text-align: center; font-style: italic; color: #A35139; margin-top: 8px;">
+            <small>bye bye!</small>
+        </p>
+    </div>
+
+</body>
+</html>
+
+<!--checklist
+3 methods of CSS application
+external - done
+internal - done
+inline - done
+
+CSS styling inclusion:
+Two element selectors - done
+One class selector - done
+One ID selector - vone
+One group selector - done
+One descendant selector - done
+One pseudo-class selector (such as a:hover) - done yayy
+-->
