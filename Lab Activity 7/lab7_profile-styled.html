@@ -1,0 +1,274 @@
+<!--
+    Nathalie Dequito
+    CMSC 3 Lab Activity #7
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nathalie (Solemniee) - Personal Profile</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        /* container & base text styling */
+        body {
+            color: #1B2632;
+            padding: 20px;
+        }
+
+        /* sroup selector for headings */
+        h1, h2, h3 {
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        /* main title ID selector */
+        #main-title {
+            color: #FFB162;
+            text-align: center;
+            font-size: 30px;
+            margin-top: 10px;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+        }
+
+        /* mark/highlight element style */
+        mark {
+            background-color: #FFB162;
+            color: #1B2632;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        /* card styling */
+        .card {
+            background-color: #EEE9DF;
+            border: 2px solid #C9C1B1;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 20px auto;
+            max-width: 720px;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+            transition: transform 0.25s ease, border-color 0.3s ease, background-color 0.3s ease;
+        }
+
+        /* descendant Selector for <p> in card */
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        /* hr style */
+        hr {
+            border: 0;
+            height: 1px;
+            background: #C9C1B1;
+            margin: 18px 0;
+        }
+
+        /* link 4 pseudo-classes */
+        a:link {
+            color: #A35139;
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:visited {
+            color: #7A3B29;
+        }
+
+        a:hover {
+            color: #FFB162;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: #1B2632;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="main-title">Nathalie (Solemniee) - Personal Profile</h1>
+
+    <!-- nav bar -->
+    <nav class="profile-nav">
+        <a href="#about">About Me</a>
+        <a href="#poems">My Poems</a>
+        <a href="#moodboard">Moodboard Wall</a>
+        <a href="#guestbook">Leave a Note</a>
+    </nav>
+
+    <!-- SECTION 1: introduction -->
+    <section id="about" class="card">
+        <h2><mark>About Me</mark></h2>
+        <p>Hello! My name is <b style="color: #A35139">Nathalie Mae R. Dequito</b>.</p>
+        <p>I am a <i>first year BSCS student</i> studying at <strong style="color: #A35139">UP Mindanao</strong>.</p>
+        <p>I want to learn more about <em>web development and programming</em>, and master these skills!</p>
+
+        <hr>
+
+        <h2><mark>More about me!</mark></h2>
+        <p>I like to read, write, and play games!</p>
+        <p>My current favorite games are <em style="color: #A35139">Reverse: 1999, and Honkai: Star Rail.</em></p>
+        <p>On my free time, I also enjoy watching anime and exploring new technologies.</p>
+        <p>I want to learn new programming languages that I've not yet explored, like <b style="color: #A35139"><i>Rust, C++, and more.</i></b></p>
+
+        <hr>
+
+        <p><b>Fun facts about me:</b></p>
+        <p>I am the 2<sup>nd</sup> child in my family.</p>
+        <p>My favorite compound formula is HNO<sub>3</sub>.</p>
+        <p>I <b style="color:#A35139">really</b> love cats!</p>
+
+        <br>
+
+        <p style="text-align: center; color: #2C3B4D; margin-top: 10px;">
+            <small>Hey, I'm whispering to you, hehe. If you want to learn more about me, check out my github repo!</small>
+        </p>
+
+        <div style="text-align: center; margin-top: 5px;">
+            <small><a href="https://github.com/Solemniie" target="_blank">My Github Account</a></small>
+        </div>
+
+        <p style="text-align: center; font-style: italic; color: #A35139; margin-top: 8px;">
+            <small>bye bye!</small>
+        </p>
+    </section>
+
+    <!-- SECTION 2: poem works -->
+    <section id="poems" class="card">
+        <h2><mark>My Poems</mark></h2>
+        <p class="section-subtitle">Quiet thoughts, sang with ink.</p>
+
+        <article class="poem-box">
+            <h3>I. Midnight Blues</h3>
+            <p class="poem-verse">
+                Every night since you visited my dreams,<br>
+                Falling asleep has been a restless affair;<br>
+                I toss and turn, chasing the moonbeams,<br>
+                While you dance in the realm of my mind. <br>
+                <br>
+                The moon sings a lullaby of silver and blue,<br>
+                Yet I cannot find solace in its glow;<br>
+                For her words echo the absence of you,<br>
+                And I am left with a heart that aches to know.<br>
+                <small style="color: #A35139;">02.14.26</small>
+            </p>
+        </article>
+
+        <article class="poem-box">
+            <h3>II. Meddle</h3>
+            <p class="poem-verse">
+                It's hard to go on when my mind<br>
+                is constantly involving you.<br>
+                The sun's rays feel like your kiss,<br>
+                and the wind lingers with your voice.<br>
+                Every little thing, it's always you, you, you.<br>
+                Would you stop meddling?
+                <small style="color: #A35139;">04.20.26</small>
+            </p>
+        </article>
+
+         <article class="poem-box">
+            <h3>III. Birthdays</h3>
+            <p class="poem-verse">
+                I do not find birthdays to be a celebration of age,<br>
+                but a reminder of the time we have left to live.<br>
+                Each year, I recount the things I regret,<br>
+                and the things I wish I had done.<br>
+                I'm glad I'm getting older,<br>
+                for those regrets will soon cease,<br>
+                and my mind will be at peace.<br>
+                <small style="color: #A35139;">05.21.26</small>
+            </p>
+        </article>
+    </section>
+
+    <!-- SECTION 3: moodboard aesthetics -->
+    <section id="moodboard" class="card">
+        <h2><mark>Moodboard Wall</mark></h2>
+        <p class="section-subtitle">A curated collage of aesthetics and things I love. Hover over a tile to inspect it!</p>
+
+        <!-- single moodboard grid para di na i-manually sigo sigo ang pictures -->
+        <div class="moodboard-grid">
+            <!--gamit ug online jpg adresses para dili local ang pics-->   
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/3a/e3/ee/3ae3ee603e60b8b83f8006447d746955.jpg" alt="A nostalgic sunset train view." referrerpolicy="no-referrer">
+                <figcaption>A dream.</figcaption>
+            </figure>
+
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/ff/93/4a/ff934a3832f851cee7bdbb9e806c3c15.jpg" alt="A cat resting on city floors." referrerpolicy="no-referrer">
+                <figcaption>My envy for a leisure rest, much like a cat.</figcaption>
+            </figure>
+
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/44/05/7f/44057f24d2e4d9b443448ef8cb74e649.jpg" alt="Book with headphones." referrerpolicy="no-referrer">
+                <figcaption>An ideal time for pondering.</figcaption>
+            </figure>
+
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/03/f2/ce/03f2cebcc67b8237c10ce29ca9088ba9.jpg" alt="Stars scribbed in a foggy window." referrerpolicy="no-referrer">
+                <figcaption>Nostalgia in the form of rain.</figcaption>
+            </figure>
+
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/f9/71/7a/f9717a92eff7de89bffdad62a0c39d9c.jpg" alt="Books, coffee, soda." referrerpolicy="no-referrer">
+                <figcaption>A chat with friends over drinks.</figcaption>
+            </figure>
+
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/e0/b5/3a/e0b53a927125a7d78adb2c07a6d2e439.jpg" alt="Champagne Coast." referrerpolicy="no-referrer">
+                <figcaption>Champagne Coast.</figcaption>
+            </figure>
+
+            <figure class="mood-photo">
+                <img src="https://i.pinimg.com/736x/39/14/e1/3914e1fbd4cac7194cdfed55bf649ef1.jpg" alt="A dreamy sunset." referrerpolicy="no-referrer">
+                <figcaption>New days, new beginnings.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- SECTION 4: leave a note -->
+    <section id="guestbook" class="card">
+        <h2><mark>Reader's Corner</mark></h2>
+        <p class="section-subtitle">Pick your favorite vibe from my profile and leave a little note:</p>
+
+        <form action="#note-sent" class="vibe-form">
+            <div class="radio-group">
+                <label class="vibe-pill">
+                    <input type="radio" name="vibe" value="poems" required>
+                    <span>My introduction~</span>
+                </label>
+                <label class="vibe-pill">
+                    <input type="radio" name="vibe" value="moodboard">
+                    <span>My poems! (˶`⩌´˶)</span>
+                </label>
+                <label class="vibe-pill">
+                    <input type="radio" name="vibe" value="cats">
+                    <span>My lovely moodboard!</span>
+                </label>
+            </div>
+
+            <input type="text" name="sender" placeholder="Your name or nickname..." required>
+            <textarea name="message" rows="3" placeholder="Write a short note, poem reaction, or song recommendation..." required></textarea>
+
+            <button type="submit">Send Vibe ִֶָ۶ৎ˖ִ ˚</button>
+        </form>
+
+        <!-- thank u banner, mag appear inig mag submit sila ug message-->
+        <div id="note-sent" class="thank-you-box">
+            <p class="thank-you-title">Thank you so much for stopping by! ദ്ദി◝ ⩊ ◜)</p>
+            <p>Your note and vibe have been received. Wishing you a cozy day ahead — <i>Solemniee</i></p>
+        </div>
+    </section>
+</body>
+</html>
